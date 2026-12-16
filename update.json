@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "green-slipper@brianhibberd.development": {
+      "updates": [
+        {
+          "version": "1.0",
+          "update_link": "https://raw.githubusercontent.com/BHibbidy/green-slipper-updates/main/green_slipper.xpi"
+        }
+      ]
+    }
+  }
+}
